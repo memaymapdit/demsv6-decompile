@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Extract and decompile a .NET single-file bundle (default: DemsV6.exe).
-
-Examples:
-    python decompile_demsv6.py
-    python decompile_demsv6.py --force
-    python decompile_demsv6.py --build
-    python decompile_demsv6.py other_app.exe -o other_app_src --build
-"""
 from __future__ import annotations
 
 import argparse
